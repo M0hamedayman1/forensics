@@ -1,0 +1,9 @@
+Assistant verification of the supplied reference fixture (not personal student execution)
+Image bytes: 1474560
+MD5: df839f116f3dc479873d71bb0581888a
+SHA-1: 48c5b5a3dbdef0be632232c78646789757a212e4
+SHA-256: f756b3d9d1a34b834655509619d8aeccc4f6a10c632241c9f438586384ff844f
+Recovered bytes: 102
+Recovered SHA-256: c3d51fd07c31fd7102a7bba762f164d1f6f1ffb9a1fc6a236fc5d5ca494c9843
+Reference artifact matches bytes at offset 17408: PASS
+Nine source captures are displayed; two have visible privacy redactions. Original source captures remain unchanged outside this public package.

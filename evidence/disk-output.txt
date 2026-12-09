@@ -1,0 +1,17 @@
+$ python evidence/analyze.py disk
+Image bytes: 1474560 
+Bytes/sector: 512   Sectors/cluster: 1 
+Root offset: 9728   Data offset: 16896
+
+STATE       NAME           CLUSTER     SIZE
+Allocated   REPORT.TXT           2       88
+SHA-256: 0a0cff30cd6c77af4efceccc71006378c64cf210df75bb5035b3e77dc5f6789b
+Content: SYNTHETIC TRAINING DATA
+Quarterly inventory report. No real confidential information.
+
+Deleted     ?OTES.TXT            3       74
+SHA-256: 04cbc8d62d37daf492d6703a370fa19054091a6b0288d8ac39d3d9216e968dc2
+Content: SYNTHETIC TRAINING DATA
+Draft notes for the fictional inventory review.
+
+Limit: residual bytes do not prove file transfer or user identity.

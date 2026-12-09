@@ -1,0 +1,3 @@
+Case marker: DF-LAB-01
+Synthetic budget record: 1250 EGP
+This file was marked deleted for the lab.

@@ -1,0 +1,10 @@
+{
+  "source_sha256": "798b6216641572fd62e45413d6fc763bc9a59d524d48790772eea96af7386612",
+  "artifact_sha256": "04cbc8d62d37daf492d6703a370fa19054091a6b0288d8ac39d3d9216e968dc2",
+  "artifact_bytes": 74,
+  "source_md5": "b56e2a4a280f7e022eaace878ac7b573",
+  "source_sha1": "3ba8fc6f20fadda2612795381968adcc321c7685",
+  "capture_count": 9,
+  "browser_errors": [],
+  "provenance": "Automated Chromium run of MA FAT12 Training Workbench; no Autopsy/FTK, no personal execution."
+}

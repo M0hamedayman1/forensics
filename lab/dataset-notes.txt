@@ -1,0 +1,5 @@
+Generated synthetic FAT12 floppy image; not acquired from a real device.
+SHA-256: 798b6216641572fd62e45413d6fc763bc9a59d524d48790772eea96af7386612
+Entry 1: allocated, name=REPORT  TXT, cluster=2, size=88, SHA-256=0a0cff30cd6c77af4efceccc71006378c64cf210df75bb5035b3e77dc5f6789b
+Entry 2: deleted, name=�OTES   TXT, cluster=3, size=74, SHA-256=04cbc8d62d37daf492d6703a370fa19054091a6b0288d8ac39d3d9216e968dc2
+Readback performed by generator; independent FTK/Autopsy test and student screenshots pending.

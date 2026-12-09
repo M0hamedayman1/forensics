@@ -1,0 +1,14 @@
+Anonymized reference record; not personal execution.
+Student execution: 9 December 2026; DF-001 / DF-LAB-01
+Autopsy 4.23.1; FTK Imager 8.3.1.6
+Deleted entry _UDGET.TXT, 102 bytes, unallocated. Extraction confirmed.
+Student recovered SHA-256: c3d51fd07c31fd7102a7bba762f164d1f6f1ffb9a1fc6a236fc5d5ca494c9843
+Reference recovered SHA-256 (calculated): c3d51fd07c31fd7102a7bba762f164d1f6f1ffb9a1fc6a236fc5d5ca494c9843
+FTK computed MD5: df839f116f3dc479873d71bb0581888a
+Bundled image MD5 (calculated): df839f116f3dc479873d71bb0581888a
+FTK computed SHA-1: 48c5b5a3dbdef0be632232c78646789757a212e4
+Bundled image SHA-1 (calculated): 48c5b5a3dbdef0be632232c78646789757a212e4
+Bundled image SHA-256 (calculated): f756b3d9d1a34b834655509619d8aeccc4f6a10c632241c9f438586384ff844f
+FTK: 2880 sectors; no bad blocks reported.
+Autopsy native HTML report supplied: DF-001, examiner [redacted], 1 data source, ingest COMPLETED, generated 2026-12-09 04:44:18; zero tagged files/images/results. Original report archive preserved.
+Student video: 79.37 seconds. Independent peer test and student original/copy SHA-256 record pending.

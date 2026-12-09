@@ -1,0 +1,14 @@
+DF-MA-2026-01 — student execution checklist
+Use only the included synthetic training image. Keep original read-only and analyze a copy.
+Official tools: https://www.autopsy.com/ and https://www.exterro.com/ftk-imager
+01 Autopsy: New Case, case number and your examiner information.
+02 Add Data Source: Disk Image, choose training-fat12.img (working copy), document timezone.
+03 Ingest: capture actual selected modules and tool version.
+04 Deleted files: locate ?OTES.TXT (first character may appear differently), show metadata.
+05 Extract the entry to a separate export folder; capture success or error.
+06 Open recovered text safely as text and capture its actual content.
+07 Calculate SHA-256 of the recovered file (PowerShell Get-FileHash with SHA256). Capture actual output; compare with expected SHA-256.
+08 Generate Autopsy HTML report; capture actual completion and retain report.
+09 FTK Imager: open the working raw image and use image verification; capture actual results and record tool version. Record SHA-256 separately where necessary.
+Do not use another student's screenshots or relabel the custom workbench screenshots as Autopsy/FTK.
+Independent peer validation and instructor-approved physical sanitization are pending.

@@ -1,0 +1,13 @@
+$ python evidence/analyze.py email
+From: Training Desk <notice@example.com>
+Reply-To: Help Desk <reply@example.net>
+To: Analyst <student@example.org>
+Subject: Synthetic mailbox review
+Date: Tue, 08 Dec 2026 10:00:00 +0000
+Authentication-Results: lab.example.org; spf=fail; dkim=none; dmarc=fail
+
+SHA-256: 80145796690ce92f9ea4a004b73f8735bee7a412318eb6ad5a8e7d2c2211f2af
+
+Observation: sender and reply-to domains differ.
+Authentication-Results is a synthetic fixture, not independent proof.
+No links visited; no attachments executed.

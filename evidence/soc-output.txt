@@ -1,0 +1,11 @@
+$ python evidence/analyze.py soc
+UTC timestamp          Event  Account      Host
+2026-12-08T10:00:01Z    4625  lab-user     LAB-01
+2026-12-08T10:00:05Z    4625  lab-user     LAB-01
+2026-12-08T10:00:12Z    4625  lab-user     LAB-01
+2026-12-08T10:01:03Z    4624  lab-user     LAB-01
+
+Failed logons: 3
+Successful logons: 1
+Disposition: investigate; failures followed by success are not proof.
+Next: verify source, user context and authorized activity.

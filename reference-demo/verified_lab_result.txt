@@ -1,0 +1,14 @@
+Image: training_fat12.img
+Bytes: 1474560
+SHA-256 original: f756b3d9d1a34b834655509619d8aeccc4f6a10c632241c9f438586384ff844f
+SHA-256 copy: f756b3d9d1a34b834655509619d8aeccc4f6a10c632241c9f438586384ff844f
+Fixture integrity: MATCH
+Deleted entry: ?UDGET.TXT
+Cluster: 3 | Bytes: 102
+Recovered SHA-256: c3d51fd07c31fd7102a7bba762f164d1f6f1ffb9a1fc6a236fc5d5ca494c9843
+Reference record match: YES
+
+Case marker: DF-LAB-01
+Synthetic budget record: 1250 EGP
+This file was marked deleted for the lab.
+Original unchanged: True

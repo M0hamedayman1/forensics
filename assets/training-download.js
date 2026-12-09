@@ -1,0 +1,3 @@
+
+// Download original training assets from static-host-compatible JSON containers.
+document.addEventListener('click',async function(e){const a=e.target.closest('a[data-training-download]');if(!a)return;e.preventDefault();try{const r=await fetch(a.href);if(!r.ok)throw Error('HTTP '+r.status);const j=await r.json();const b=Uint8Array.from(atob(j.base64),c=>c.charCodeAt(0));const u=URL.createObjectURL(new Blob([b],{type:'application/octet-stream'}));const link=document.createElement('a');link.href=u;link.download=j.filename;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(u),10000);}catch(err){alert('Download unavailable: '+err.message);}});
